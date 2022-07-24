@@ -14,3 +14,23 @@ To create a new equal temperament scale click _New Scale > Equal temperament_ an
 * **Absolute degrees** allows you to specify a mode in terms of absolute edo degrees, for example a minor scale in 19edo would be spelled 3 5 8 11 13 16 19. Each entry correspond to a note in your scale.
 
 * **Interval to divide** will usually be 2/1 (octave) but could be a different value, for example to make Bohlen-Pierce you would have 13 divisions of 3/1.
+
+## Rank-2 temperament
+A rank-2 temperament is constructed from an interval called the generator. It's stacked both up and down starting from 1/1. The result is then reduced by the period. For example taking the generator to be 3/2 and going up twice and down once results in pitches 1/1, 3/2, 9/4 and 2/3. Taking the period to be 2/1 the reduced result is 2/1, 3/2, 9/8 and 4/3. Finally this is sorted by pitch to give 9/8, 4/3, 3/2 and 2/1.
+
+A moment of symmetry (MOS) is a convenient scale size that result in only two step sizes. Those are shown at the bottom and hovering over the button shows you the number of large steps and small steps in the scale.
+
+[Rank-2 temperaments](https://en.xen.wiki/w/Tour_of_regular_temperaments#Rank-2_temperaments) can also be created by combining two [vals](https://en.xen.wiki/w/Val) which you can think of as equal divisions of the octave. The resulting temperament will share characteristics from both edos, but is more accurate than either of them when compared with just intonation. When using **Vals** you must always give the **Subgroup / Prime limit**. A subgroup like "2.3.7" means that only fractions involving 2, 3 and 7 are considered when optimizing the tuning. Composite and fractional subgroups like 2.9.5 and 2.3.13/5.19/5 are supported. Vals can be given in [Wart notation](https://en.xen.wiki/w/Val#Shorthand_notation) where the letters correspond to the subgroup and not primes directly.
+
+You're more likely to find comma lists on the Xenharmonic Wiki so those are supported as well. Just copy & paste the list to the text input labeled **Comma list** and a subgroup is automatically inferred. If your list doesn't involve all primes of interest you may have to enter the largest prime in the **Subgroup / Prime limit** field. If everything goes successfully you will see a list of MOS sizes. Clicking on one will calculate the generator and period and take you back to the **Generator** method.
+
+Some temperaments give Multi-MOS scales which have a fraction of the octave as the period. When coming from **Vals** or **Comma list** the number of periods is automatically set to give a scale that repeats at 1200 cents. The **Generators up/down from 1/1** are distributed among the periods. When tempering *up* corresponds to the number of large intervals and *down* to the number of small intervals in the root position of the scale.
+
+### Advanced options
+By expanding the **Advanced options** section you can select the tuning method.
+* **TE**: Tenney-Euclid least-squares tuning
+* **POTE**: Pure octaves Tenney-Euclid, naïve stretching of the TE tuning
+* **CTE**: Constrained Tenney-Euclid tuning, more accurate than POTE and the default
+
+**Weights** determine how important each (formal) prime in the subgroup is. The default is an inverse logarithmic weighting.
+**Constraints** determine unchanged intervals for CTE. For example 81/80 as the comma list and 2/1, 5/4 as the constraints results in quarter-comma meantone.
