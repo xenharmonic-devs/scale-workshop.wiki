@@ -16,3 +16,7 @@ The left column drop downs provides couple of useful functions.
 
 * New scale: generate a new scale or load one from a file
 * Modify scale: apply some transformation to a scale that is currently loaded
+
+## More resources
+Learn how to...
+* [[Import/export tunings|Import-export-tunings]]
