@@ -34,3 +34,40 @@ By expanding the **Advanced options** section you can select the tuning method.
 
 **Weights** determine how important each (formal) prime in the subgroup is. The default is an inverse logarithmic weighting.
 **Constraints** determine unchanged intervals for CTE. For example 81/80 as the comma list and 2/1, 5/4 as the constraints results in quarter-comma meantone.
+
+## Harmonic series segment
+Generate a segment of the harmonic series by specifying the lowest and highest harmonics to be part of the scale.
+
+## Subharmonic series segments
+Generate a segment of the subharmonic series by specifying the lowest and highest subharmonics to be part of the scale.
+
+## Enumerate chord
+Create a scale from a list of harmonics separated by colons.
+E.g. 4:5:6:7:8
+
+## Combination product set
+Create a scale by multiplying harmonics in different combinations, reduced by the equave and sorted in ascending order.
+
+[Combination product set (Xenharmonic Wiki)](https://en.xen.wiki/w/Combination_product_set)
+
+## Moment of symmetry scale
+TODO
+
+## Euler-Fokker genus
+TODO
+
+## Dwarf scale
+TODO
+
+## Cross polytope
+TODO
+
+## Span lattice
+TODO
+
+## Clear scale
+Clears the scale. An empty scale is interpreted the same as a single line of 1/1.
+
+## Additional resources
+* [[Importing scales|Import-export-tunings]]
+* [[Presets|Presets]]
