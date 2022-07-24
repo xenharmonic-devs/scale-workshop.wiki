@@ -20,3 +20,4 @@ The left column drop downs provides couple of useful functions.
 ## More resources
 Learn how to...
 * [[Import/export tunings|Import-export-tunings]]
+* [[Design scales|Scale-design]]
