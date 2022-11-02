@@ -39,14 +39,17 @@ By expanding the **Advanced options** section you can select the tuning method.
 **Constraints** determine unchanged intervals for CTE. For example 81/80 as the comma list and 2/1, 5/4 as the constraints results in quarter-comma meantone.
 
 ## Harmonic series segment
-Generate a segment of the harmonic series by specifying the lowest and highest harmonics to be part of the scale.
+Generate a segment of the harmonic series by specifying the lowest and highest harmonics to be part of the scale. If the highest harmonic is double that of the lowest harmonic then the scale will repeat at the octave.
 
 ## Subharmonic series segments
-Generate a segment of the subharmonic series by specifying the lowest and highest subharmonics to be part of the scale.
+Generate a segment of the subharmonic series by specifying the lowest and highest subharmonics to be part of the scale. If the highest subharmonic is double that of the lowest subharmonic then the scale will repeat at the octave.
 
 ## Enumerate chord
 Create a scale from a list of harmonics separated by colons.
 E.g. 4:5:6:7:8
+
+You can use any intervals besides bare harmonics and use space as a separator instead of the colon. This allows you to copy & paste one-liners such as:
+1/1 9/8 39/32 4/3 3/2 13/8 16/9 2/1
 
 ## Combination product set
 Create a scale by multiplying harmonics in different combinations, reduced by the equave and sorted in ascending order.
@@ -54,7 +57,17 @@ Create a scale by multiplying harmonics in different combinations, reduced by th
 [Combination product set (Xenharmonic Wiki)](https://en.xen.wiki/w/Combination_product_set)
 
 ## Moment of symmetry scale
-TODO
+MOS scales are generalizations of the diatonic scale where every interval spanning the same number of scale steps comes in at most two different sizes (think of major/minor seconds, major/minor thirds, etc.). They have nice melodic properties and offer a good starting point for designing scales.
+
+In particular this applies to the intervals spanning a single scale step (called the small and large steps) and the MOS scale is defined by the number of small/large steps and their relative sizes. The steps are distributed as evenly as possible and scaled to fit inside an octave (or any other specified equave).
+
+You can also specify the mode (rotation) of the scale using the *Bright generators up* parameter. Brighter modes, such as Lydian in diatonic, have higher *up* values. The value of *up* also specifies the number of large (major) intervals compared to small (minor) ones in root position.
+
+To quickly select a MOS pattern (the number of small and large steps) use the pyramid option.
+
+To explore what MOS patterns are supported by a given equal division of the octave use the EDO option.
+
+[MOS scale (Xenharmonic Wiki)](https://en.xen.wiki/w/MOS_scale)
 
 ## Euler-Fokker genus
 TODO
