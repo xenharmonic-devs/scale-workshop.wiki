@@ -4,6 +4,7 @@ _User guide 2.0_
 Scale Workshop allows you to design microtonal scales and play them in your web browser. Export your scales for use with VST instruments. Convert Scala files to various tuning formats.
 
 ## Overview
+![image](https://user-images.githubusercontent.com/1253499/199544078-f7f78672-10d7-4580-8649-a190459e261e.png)
 
 The first thing you'll see is the scale builder interface. It is split in to 4 sections.
 
