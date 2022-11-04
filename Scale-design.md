@@ -70,10 +70,12 @@ To explore what MOS patterns are supported by a given equal division of the octa
 [MOS scale (Xenharmonic Wiki)](https://en.xen.wiki/w/MOS_scale)
 
 ## Euler-Fokker genus
-TODO
+Euler-Fokker genera are scales that consist of all [divisors](https://en.wikipedia.org/wiki/Divisor) of a given positive integer n, reduced to an octave.
+[Euler-Fokker genus (Xenharmonic Wiki)](https://en.xen.wiki/w/Euler-Fokker_genus)
 
 ## Dwarf scale
-TODO
+Dwarf scales are just intonation detemperings of equal temperaments. If you apply the *Temper* modifier with the same val as used for the generation of the dwarf you get an equally tempered scale.
+[Dwarf (Xenharmonic Wiki)](https://en.xen.wiki/w/Dwarf)
 
 ## Cross polytope
 TODO
