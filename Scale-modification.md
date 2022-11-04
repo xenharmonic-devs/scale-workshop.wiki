@@ -35,10 +35,12 @@ Retune each interval in the scale to the nearest [harmonic](https://en.wikipedia
 Retune each interval in the scale to the nearest [undertone](https://en.wikipedia.org/wiki/Undertone_series) with the given numerator.
 
 ## Equalize
-TODO
+Retune each interval in the scale to the nearest equal step. Divides the last interval (the interval of repetition/equivalence) equally in pitch-space.
 
 ## Temper
-TODO
+Apply a given mapping from prime factors to cents. The difference from [just intonation](https://en.xen.wiki/w/Just_intonation) is accumulated in [cents](https://en.wikipedia.org/wiki/Cent_(music)) while still displaying to original ratios. Can be used to make [commas](https://en.xen.wiki/w/Comma) disappear.
+
+For example entering the scale 9/8 5/4 3/2 5/3 2/1 and tempering out 81/80 will make it so that a (reduce) stack of four fifths (3/2) lines exactly with the major third (5/4) because 81/64 differs from 5/4 by a factor of 81/80.
 
 ## Convert interval values
-TODO
+Change how intervals are displayed. If you manually modify your scale after conversion the change becomes permanent.
