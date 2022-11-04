@@ -78,14 +78,15 @@ Dwarf scales are just intonation detemperings of equal temperaments. If you appl
 [Dwarf (Xenharmonic Wiki)](https://en.xen.wiki/w/Dwarf)
 
 ## Cross polytope
-TODO
+Given a list of intervals *Cross polytope* adds their inverses and reduces everything by the octave/equave. The resulting scale is symmetric in pitch and forms a [Cross polytope](https://en.wikipedia.org/wiki/Cross-polytope) in monzo space.
 
 ## Span lattice
-TODO
+Stack a number of copies of given intervals on top of one another in all combinations and reduce by the octave/equave. The resulting scale will allow you to repeat the same harmony along each of the "dimensions" given by the original intervals.
 
 ## Clear scale
 Clears the scale. An empty scale is interpreted the same as a single line of 1/1.
 
 ## Additional resources
+* [[Scale modification|Scale-modification]]
 * [[Importing scales|Import-export-tunings]]
 * [[Presets|Presets]]
