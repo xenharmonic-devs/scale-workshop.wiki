@@ -23,3 +23,4 @@ Learn how to...
 * [[Import/export tunings|Import-export-tunings]]
 * [[Design scales|Scale-design]]
 * [[Modify scales|Scale-modification]]
+* [[The synthesizer|Synthesizer]]
