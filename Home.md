@@ -22,3 +22,4 @@ The left column drop downs provides couple of useful functions.
 Learn how to...
 * [[Import/export tunings|Import-export-tunings]]
 * [[Design scales|Scale-design]]
+* [[Modify scales|Scale-modification]]
