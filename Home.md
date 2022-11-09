@@ -25,4 +25,4 @@ Learn how to...
 * [[Manually enter data|Data-entry]]
 * [[Modify scales|Scale-modification]]
 * [[Use the synthesizer|Synthesizer]]
-* [[Interface with MIDI|MIDI]]
+* [[Interface with MIDI|MIDI I⧸O]]
