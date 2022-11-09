@@ -24,4 +24,4 @@ Learn how to...
 * [[Design scales|Scale-design]]
 * [[Manually enter data|Data-entry]]
 * [[Modify scales|Scale-modification]]
-* [[The synthesizer|Synthesizer]]
+* [[Use the synthesizer|Synthesizer]]
