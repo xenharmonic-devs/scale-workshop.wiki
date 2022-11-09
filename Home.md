@@ -26,5 +26,6 @@ Learn how to...
 * [[Modify scales|Scale-modification]]
 * [[Use the synthesizer|Synthesizer]]
 * [[Interface with MIDI|MIDI I⧸O]]
+* [[Analyse your scale|Analysis]]
 
 [[Misc. tips]]
