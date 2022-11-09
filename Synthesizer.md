@@ -12,6 +12,10 @@ Note: QWERTY note input is disabled any time that a text or input field has focu
 
 Technically all international keyboard layouts are supported, but some browsers fail to detect the physical layout. Users who wish to see their keyboard layout supported are encouraged to file a bug report detailing which keys do not work as expected and be willing to do some testing to figure out how to resolve the issues.
 
+Holding down *Shift* while pressing a key causes the note to sustain until you press the same key again. To release all sustained keys, press the key to the left of digit *1*.
+
+You can quickly change octaves/equaves with numpad * and */* keys. You can transpose the scale by one scale degree using numpad *+* and *-*.
+
 ### Using a piano-style layout
 As an alternative to the isomorphic approach the (typing) keyboard can be used in a layout that mimics a piano keyboard.
 
