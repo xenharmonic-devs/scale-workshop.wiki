@@ -25,3 +25,33 @@ Please note that your scale size must be a multiple of the number of **Key color
 
 ## Playing with mouse / touch screen
 Move to the **Virtual Keyboard** tab in the top menu to see a grid. Click / touch the grid to hear your scale. The mapping on the grid is the same as on the QWERTY keys. The grid is replaced with piano when **Piano-style layers** is selected on the **Synth** tab.
+
+## Changing the sound of the synth
+The synth has the following options:
+* **Main volume**
+* **Waveform**: Defaults to a semisine. More details below.
+* **Envelope controls**:
+  * **Attack time**: Affects how long it takes for the sound to swell to full velocity.
+  * **Decay time**: Affects how long it takes for the sound to decay to sustain level after reaching full velocity.
+  * **Sustain level**: Determines how loud the sound is kept for long notes.
+  * **Release time**: Affects how long it takes for the sound to fade away after the key is released.
+* **Presets**: Quickly set the envelope controls to a predetermined configuration.
+* **Max polyphony**: How many notes can be played at the same time. (Higher polyphony requires more processing power.)
+* **Audio delay**: If you hear clicks or pops at the start of notes, adjust the delay until they disappear.
+
+### Available waveforms
+* **sine**: Pure tone and the most neutral timbre that has the least clashes with other notes.
+* **square**: Harsh timbre consisting of odd harmonics only.
+* **sawtooth**: Harsh and full timbre featuring all harmonics.
+* **triangle**: Softer version of the square wave.
+* **warm(n)**: Progressively softer tones with limited harmonics.
+* **octaver**: Pure tones in octaves similar to a classic organ sound.
+* **brightness**: Bright and thin timbre.
+* **harmonicbell**: Harmonics 1, 2, 3, 4, 5 and 11 emulating a metallic bell sound.
+* **semisine**: Softer timbre featuring all harmonics.
+* **rich**: Only contains harmonics that are multiples of 2, 3 and 5. (2.3.5)
+* **slender**: 2.3.7
+* **didacus**: 2.5.7
+* **bohlen**: 3.5.7
+* **glass**: 2.7.11
+* **boethius**: 2.3.19
