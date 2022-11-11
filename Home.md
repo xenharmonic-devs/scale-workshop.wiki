@@ -27,5 +27,6 @@ Learn how to...
 * [[Use the synthesizer|Synthesizer]]
 * [[Interface with MIDI|MIDI I⧸O]]
 * [[Analyse your scale|Analysis]]
-
-[[Misc. tips]]
+### Tips and answers
+* [[Misc. tips]]
+* [[Frequently Asked Questions|FAQ]]
