@@ -30,3 +30,4 @@ Learn how to...
 ### Tips and answers
 * [[Misc. tips]]
 * [[Frequently Asked Questions|FAQ]]
+* [[How to use Scale Workshop with a screen reader]]
