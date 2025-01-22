@@ -44,6 +44,7 @@ The synth has the following options:
 * **Audio delay**: If you hear clicks or pops at the start of notes, adjust the delay until they disappear.
 
 ### Available waveforms
+#### Periodic
 * **sine**: Pure tone and the most neutral timbre that has the least clashes with other notes.
 * **square**: Harsh timbre consisting of odd harmonics only.
 * **sawtooth**: Harsh and full timbre featuring all harmonics.
@@ -59,3 +60,16 @@ The synth has the following options:
 * **bohlen**: 3.5.7
 * **glass**: 2.7.11
 * **boethius**: 2.3.19
+
+#### Unison
+A chosen number of unison voices of a periodic wave like above, detuned by *spread*.
+
+#### Aperiodic
+* **jegogan**, **jublag**, **ugal**, **gender**: Partials of corresponding Balinese gamelan instruments, taken [from here](https://pubs.aip.org/asa/jasa/article/127/5/EL197/783208/Vibrational-characteristics-of-Balinese-gamelan).
+* **piano**: Piano partials, models inharmonicity of the typical piano register.
+* **tin**: Partials of the form $n^{8/9}$, becoming denser in the high end.
+* **bronze**: Partials of the form $n^{4/3}$, becoming rarer in the high end.
+* **steel**: Partials of the form $n^{3/2}$, even more rare.
+* **silver**: Partials of the form $n^{5/3}$.
+* **platinum**: Partials of the form $n^{5/2}$, the most sparse in this family.
+* **12-TET**: Partials tuned for better alignment with 12edo intervals.
